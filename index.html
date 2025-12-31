@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <title>Emissão de DAS e Regularização MEI</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Auxiliamos MEIs na emissão do DAS e regularização do CNPJ. Atendimento rápido via WhatsApp.">
+
+    <!-- Google Ads -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17791799873"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-17791799873');
+    </script>
+
+    <script>
+        // Captura parâmetros UTM
+        const params = new URLSearchParams(window.location.search);
+        const keyword = params.get('utm_term') || 'não informado';
+        const campaign = params.get('utm_campaign') || 'campanha';
+
+        function gerarMensagem() {
+            let msg = "Olá, vim pelo Google Ads.%0A";
+            msg += "Campanha: " + campaign + "%0A";
+            msg += "Pesquisa realizada: " + keyword;
+            return msg;
+        }
+
+        function abrirWhatsapp() {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-17791799873/whatsapp'
+            });
+
+            const phone = "5599984058386";
+            const url = "https://api.whatsapp.com/send?phone=" + phone + "&text=" + gerarMensagem();
+            window.open(url, "_blank");
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
+
+    <style>
+        body { background:#f5f5f5; font-family:Arial; }
+        .hero { background:#0f5132; color:#fff; padding:40px 20px; text-align:center; }
+        .box { background:#fff; padding:30px; margin-top:-30px; border-radius:6px; box-shadow:0 0 10px rgba(0,0,0,.1); }
+        .btn-whatsapp { background:#25d366; color:#fff; font-size:18px; padding:15px; }
+        footer { margin-top:40px; background:#eee; padding:20px; font-size:12px; }
+    </style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Emissão de DAS e Regularização MEI</h1>
+    <p>Atendimento especializado para MEIs e pequenas empresas</p>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-8 col-md-offset-2 box">
+
+            <h2>Como podemos ajudar?</h2>
+            <ul>
+                <li>✔ DAS MEI em atraso</li>
+                <li>✔ Regularização de CNPJ</li>
+                <li>✔ Orientação tributária</li>
+            </ul>
+
+            <hr>
+
+            <h3>Atendimento imediato</h3>
+            <p>Clique no botão abaixo e fale agora com um especialista.</p>
+
+            <button onclick="abrirWhatsapp()" class="btn btn-whatsapp btn-block">
+                Falar no WhatsApp agora
+            </button>
+
+        </div>
+    </div>
+</div>
+
+<footer class="text-center">
+    <p>
+        Este site não possui vínculo com órgãos governamentais.<br>
+        Serviço privado de orientação administrativa.
+    </p>
+    <p>© 2025 - Atendimento MEI</p>
+</footer>
+
+</body>
+</html>
